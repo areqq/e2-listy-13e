@@ -163,7 +163,6 @@ L 74 0083:251C:00D5 visible=1 src=bat
 L 75 00E8:25E4:00D5 visible=1 src=bat
 L 76 0095:251C:00D5 visible=1 src=bat
 L 77 1392:2710:00D5 visible=1 src=bat
-L 78 00D2:25E4:00D5 visible=1 src=bat
 L 79 139A:2710:00D5 visible=1 src=bat
 L 8 0074:251C:00D5 visible=1 src=bat
 L 80 1389:2710:00D5 visible=1 src=bat
@@ -306,7 +305,7 @@ S 00CC:25E4:00D5 type=22 ca=1 "Тянков Фолк" "VIVACOM"
 S 00CD:25E4:00D5 type=22 ca=1 "Fantazzy" "VIVACOM"
 S 00D0:25E4:00D5 type=22 ca=1 "Nova Sport" "VIVACOM"
 S 00D1:25E4:00D5 type=22 ca=1 "Планета Фолк" "VIVACOM"
-S 00D2:25E4:00D5 type=22 ca=1 "7/8 TV" "VIVACOM"
+S 00D2:25E4:00D5 type=22 ca=1 "No Name" "VIVACOM"
 S 00D3:25E4:00D5 type=22 ca=1 "Фолклор ТВ" "VIVACOM"
 S 00D4:25E4:00D5 type=22 ca=1 "Viasat Nature" "VIVACOM"
 S 00D5:2648:00D5 type=22 ca=1 "No Name" "VIVACOM"

@@ -9,7 +9,7 @@ L 102 10E0:03E8:013E visible=1 src=nit
 L 103 3DD7:0640:013E visible=1 src=nit
 L 104 13F3:05DC:013E visible=1 src=nit
 L 105 10EB:03E8:013E visible=1 src=nit
-L 106 3D67:2C88:013E visible=1 src=nit
+L 106 1405:05DC:013E visible=1 src=nit
 L 107 32D7:0190:013E visible=1 src=nit
 L 108 4239:2F44:013E visible=1 src=nit
 L 109 0C23:1E78:0071 visible=1 src=nit
@@ -102,9 +102,7 @@ L 20 3DD2:0640:013E visible=1 src=nit
 L 200 33B1:3390:0071 visible=1 src=nit
 L 202 33D9:3390:0071 visible=1 src=nit
 L 203 3343:3390:0071 visible=1 src=nit
-L 2095 1404:05DC:013E visible=1 src=nit
 L 210 0709:32C8:013E visible=1 src=nit
-L 2106 1405:05DC:013E visible=1 src=nit
 L 211 070A:32C8:013E visible=1 src=nit
 L 2118 0C28:1E78:0071 visible=1 src=nit
 L 212 3E2B:2EE0:013E visible=1 src=nit
@@ -123,7 +121,6 @@ L 224 070F:32C8:013E visible=1 src=nit
 L 229 3E1F:2EE0:013E visible=1 src=nit
 L 23 1139:2AF8:013E visible=1 src=nit
 L 230 33B8:3390:0071 visible=1 src=nit
-L 2308 1402:05DC:013E visible=1 src=nit
 L 232 33BA:3390:0071 visible=1 src=nit
 L 239 1C8B:1CE8:0071 visible=1 src=nit
 L 24 290B:1EDC:0071 visible=1 src=nit
@@ -139,7 +136,6 @@ L 3 3ABD:0514:013E visible=1 src=nit
 L 30 13F1:05DC:013E visible=1 src=nit
 L 307 003D:1964:013E visible=1 src=nit
 L 308 003E:1964:013E visible=1 src=nit
-L 308 3D56:2C88:013E visible=1 src=nit
 L 31 0021:1964:013E visible=1 src=nit
 L 32 0C30:1E78:0071 visible=1 src=nit
 L 32004 1CD6:1CE8:0071 visible=1 src=nit
@@ -151,6 +147,7 @@ L 333 3E30:2EE0:013E visible=1 src=nit
 L 34 378A:044C:013E visible=1 src=nit
 L 340 290A:1EDC:0071 visible=1 src=nit
 L 341 3E24:2EE0:013E visible=1 src=nit
+L 342 1402:05DC:013E visible=1 src=nit
 L 35 0C2A:1E78:0071 visible=1 src=nit
 L 36 1C86:1CE8:0071 visible=1 src=nit
 L 37 1C87:1CE8:0071 visible=1 src=nit
@@ -282,7 +279,7 @@ L 946 452F:30D4:013E visible=1 src=nit
 L 947 2149:3070:013E visible=1 src=nit
 L 948 030F:1F40:013E visible=1 src=nit
 L 949 0215:0384:013E visible=1 src=nit
-L 95 3D5F:2C88:013E visible=1 src=nit
+L 95 1404:05DC:013E visible=1 src=nit
 L 952 0323:3BC4:013E visible=1 src=nit
 L 96 33A6:3390:0071 visible=1 src=nit
 L 960 0D49:1450:013E visible=1 src=nit
@@ -564,9 +561,6 @@ S 3B69:012C:013E type=1 ca=1 "ID HD" "Cyfrowy Polsat S.A."
 S 3B6A:012C:013E type=1 ca=1 "Discovery Science HD" "Cyfrowy Polsat S.A."
 S 3B6B:012C:013E type=1 ca=1 "DTX HD" "Cyfrowy Polsat S.A."
 S 3B6D:012C:013E type=1 ca=1 "CNN Europe HD" "Cyfrowy Polsat S.A."
-S 3D56:2C88:013E type=1 ca=1 "Motowizja HD" "Cyfrowy Polsat S.A."
-S 3D5F:2C88:013E type=1 ca=1 "TVP ABC" "Cyfrowy Polsat S.A."
-S 3D67:2C88:013E type=1 ca=1 "TVP Historia" "Cyfrowy Polsat S.A."
 S 3D69:2C88:013E type=1 ca=1 "Eleven Sports 1" "Cyfrowy Polsat S.A."
 S 3D6A:2C88:013E type=1 ca=1 "Eleven Sports 2" "Cyfrowy Polsat S.A."
 S 3D6B:2C88:013E type=1 ca=1 "Eleven Sports 3" "Cyfrowy Polsat S.A."
@@ -583,7 +577,7 @@ S 3DD8:0640:013E type=1 ca=1 "Travel HD" "Cyfrowy Polsat S.A."
 S 3DD9:0640:013E type=1 ca=1 "Food Network" "Cyfrowy Polsat S.A."
 S 3DEA:0640:013E type=1 ca=0 "TVN HD" "Cyfrowy Polsat S.A"
 S 3DEB:0640:013E type=1 ca=0 "TVN 7 HD" "Cyfrowy Polsat SA"
-S 3E1D:2EE0:013E type=1 ca=1 "Sundance HD" "Cyfrowy Polsat S.A."
+S 3E1D:2EE0:013E type=1 ca=1 "FilmMania" "Cyfrowy Polsat S.A."
 S 3E1E:2EE0:013E type=1 ca=1 "E! Entertainment" "Cyfrowy Polsat S.A."
 S 3E1F:2EE0:013E type=1 ca=1 "Polsat Film 2 HD" ""
 S 3E20:2EE0:013E type=1 ca=1 "SciFi HD" "Cyfrowy Polsat S.A."

@@ -81,10 +81,9 @@ L 18 33B8:3390:0071 visible=1 src=bat
 L 180 3D6B:2C88:013E visible=1 src=bat
 L 181 3D6C:2C88:013E visible=1 src=bat
 L 182 070F:32C8:013E visible=1 src=bat
-L 183 3A9E:0514:013E visible=1 src=bat
 L 184 3B67:012C:013E visible=1 src=bat
 L 185 3B68:012C:013E visible=1 src=bat
-L 186 4284:2BC0:013E visible=1 src=bat
+L 186 3A9E:0514:013E visible=1 src=bat
 L 187 3E24:2EE0:013E visible=1 src=bat
 L 19 33BB:3390:0071 visible=1 src=bat
 L 190 1402:05DC:013E visible=1 src=bat
@@ -103,7 +102,6 @@ L 204 3AF1:0514:013E visible=1 src=bat
 L 205 3AA5:0514:013E visible=1 src=bat
 L 206 3AEC:0514:013E visible=1 src=bat
 L 208 3E23:2EE0:013E visible=1 src=bat
-L 209 290A:1EDC:0071 visible=1 src=bat
 L 21 3A99:0514:013E visible=1 src=bat
 L 210 116F:2AF8:013E visible=1 src=bat
 L 211 1170:2AF8:013E visible=1 src=bat
@@ -122,13 +120,16 @@ L 222 10DE:03E8:013E visible=1 src=bat
 L 223 3B6B:012C:013E visible=1 src=bat
 L 224 3E1E:2EE0:013E visible=1 src=bat
 L 225 13FF:05DC:013E visible=1 src=bat
+L 226 4284:2BC0:013E visible=1 src=bat
 L 227 0C30:1E78:0071 visible=1 src=bat
 L 228 3B69:012C:013E visible=1 src=bat
 L 229 140B:05DC:013E visible=1 src=bat
 L 23 13F1:05DC:013E visible=1 src=bat
 L 230 3D75:2C88:013E visible=1 src=bat
 L 231 10E0:03E8:013E visible=1 src=bat
+L 232 290A:1EDC:0071 visible=1 src=bat
 L 233 1C8F:1CE8:0071 visible=1 src=bat
+L 234 4232:2F44:013E visible=1 src=bat
 L 239 42C2:2BC0:013E visible=1 src=bat
 L 24 13F2:05DC:013E visible=1 src=bat
 L 240 3785:044C:013E visible=1 src=bat
@@ -148,7 +149,7 @@ L 256 429A:2BC0:013E visible=1 src=bat
 L 257 3D78:2C88:013E visible=1 src=bat
 L 258 2909:1EDC:0071 visible=1 src=bat
 L 26 3A9B:0514:013E visible=1 src=bat
-L 260 422B:2F44:013E visible=1 src=bat
+L 260 37A0:044C:013E visible=1 src=bat
 L 265 233E:2328:013E visible=1 src=bat
 L 266 3330:1388:013E visible=1 src=bat
 L 267 0328:3BC4:013E visible=1 src=bat
@@ -176,7 +177,6 @@ L 288 1C8D:1CE8:0071 visible=1 src=bat
 L 289 423B:3DB8:013E visible=1 src=bat
 L 29 3A9A:0514:013E visible=1 src=bat
 L 290 423C:3DB8:013E visible=1 src=bat
-L 291 4232:2F44:013E visible=1 src=bat
 L 292 1C86:1CE8:0071 visible=1 src=bat
 L 293 13FE:05DC:013E visible=1 src=bat
 L 295 1200:2B5C:013E visible=1 src=bat
@@ -194,10 +194,10 @@ L 310 1419:05DC:013E visible=1 src=bat
 L 312 1C98:1CE8:0071 visible=1 src=bat
 L 313 1CA8:1CE8:0071 visible=1 src=bat
 L 314 1CA4:1CE8:0071 visible=1 src=bat
-L 32 3D55:2C88:013E visible=1 src=bat
 L 33 32CE:0190:013E visible=1 src=bat
 L 34 32D0:0190:013E visible=1 src=bat
 L 35 32CF:0190:013E visible=1 src=bat
+L 355 3D55:2C88:013E visible=1 src=bat
 L 356 4336:300C:013E visible=1 src=bat
 L 357 0587:170C:013F visible=1 src=bat
 L 358 031F:3BC4:013E visible=1 src=bat
@@ -286,7 +286,9 @@ L 499 0202:0384:013E visible=1 src=bat
 L 5 3DCD:0640:013E visible=1 src=bat
 L 50 3DED:0640:013E visible=1 src=bat
 L 500 0205:0384:013E visible=1 src=bat
-L 501 37A0:044C:013E visible=1 src=bat
+L 501 422B:2F44:013E visible=1 src=bat
+L 502 1132:2AF8:013E visible=1 src=bat
+L 503 1193:2AF8:013E visible=1 src=bat
 L 506 232C:2328:013E visible=1 src=bat
 L 51 10EA:03E8:013E visible=1 src=bat
 L 513 07D4:22C4:013E visible=1 src=bat
@@ -428,7 +430,6 @@ L 712 17D5:042A:0001 visible=1 src=bat
 L 713 1C7A:0457:0001 visible=1 src=bat
 L 714 1C20:0457:0001 visible=1 src=bat
 L 716 2F69:0454:0001 visible=1 src=bat
-L 72 3D87:2C88:013E visible=1 src=bat
 L 720 1AF9:03FE:0001 visible=1 src=bat
 L 721 1AFA:03FE:0001 visible=1 src=bat
 L 723 79E0:0443:0001 visible=1 src=bat
@@ -756,6 +757,7 @@ S 10E5:03E8:013E type=1 ca=1 "CARTOON Network HD" "CANAL+"
 S 10EA:03E8:013E type=1 ca=1 "TVN24 BiS HD" "CANAL+"
 S 10EB:03E8:013E type=1 ca=1 "HGTV" "CANAL+"
 S 1131:2AF8:013E type=1 ca=1 "CANAL+ 360" "CANAL+"
+S 1132:2AF8:013E type=1 ca=1 "CANAL+ 1 HD" "CANAL+"
 S 1133:2AF8:013E type=1 ca=1 "BBC FIRST" "CANAL+"
 S 1134:2AF8:013E type=1 ca=1 "BBC Earth HD" "CANAL+"
 S 1136:2AF8:013E type=1 ca=1 "CANAL+ EXTRA 1" "CANAL+"
@@ -776,6 +778,7 @@ S 118B:2AF8:013E type=12 ca=0 "GDATA" "CANAL+"
 S 118C:2AF8:013E type=12 ca=0 "STB GFR" "CANAL+"
 S 118F:2AF8:013E type=1 ca=1 "DATA" "CANAL+"
 S 1190:2AF8:013E type=132 ca=1 "NETFLIX" "CANAL+"
+S 1193:2AF8:013E type=1 ca=0 "TV RACHUNEK" "CANAL+"
 S 11FE:2B5C:013E type=1 ca=1 "Simaye Azadi HD" "CANAL+"
 S 1200:2B5C:013E type=1 ca=1 "Daystar HD" "CANAL+"
 S 1325:33F4:013E type=1 ca=1 "KBS World HD" "CANAL+"
@@ -1067,7 +1070,7 @@ S 3787:044C:013E type=1 ca=1 "FILMBOX+ emotion" "CANAL+"
 S 3788:044C:013E type=1 ca=1 "FILMBOX+ comedy" "CANAL+"
 S 3789:044C:013E type=1 ca=1 "FILMBOX+ hits" "CANAL+"
 S 378A:044C:013E type=1 ca=1 "FILMBOX+ one" "CANAL+"
-S 37A0:044C:013E type=1 ca=1 "Mezzo." "CANAL+"
+S 37A0:044C:013E type=1 ca=1 "Mezzo" "CANAL+"
 S 37A1:044C:013E type=1 ca=1 "Hustler HD" "CANAL+"
 S 37A2:044C:013E type=1 ca=1 "Blue Hustler" "CANAL+"
 S 37A3:044C:013E type=1 ca=1 "Private TV HD" "CANAL+"
@@ -1118,10 +1121,9 @@ S 3D6B:2C88:013E type=1 ca=1 "Eleven Sports 3 HD" "CANAL+"
 S 3D6C:2C88:013E type=1 ca=1 "Eleven Sports 4 HD" "CANAL+"
 S 3D6E:2C88:013E type=1 ca=1 "StudioMed TV" "CANAL+"
 S 3D75:2C88:013E type=1 ca=1 "HOME TV" "CANAL+"
-S 3D76:2C88:013E type=1 ca=1 "NUTA GOLD" "CANAL+"
-S 3D77:2C88:013E type=1 ca=1 "NUTA.TV" "CANAL+"
+S 3D76:2C88:013E type=1 ca=1 "Music Gold" "CANAL+"
+S 3D77:2C88:013E type=1 ca=1 "Music TV" "CANAL+"
 S 3D78:2C88:013E type=1 ca=1 "Power TV" "CANAL+"
-S 3D87:2C88:013E type=1 ca=1 "CANAL+ 1 HD" "CANAL+"
 S 3DAE:2C88:013E type=1 ca=1 "TV RACHUNEK" "CANAL+"
 S 3DCD:0640:013E type=1 ca=1 "TVN HD" "CANAL+"
 S 3DCE:0640:013E type=1 ca=1 "TVN Style HD" "CANAL+"
@@ -1135,7 +1137,7 @@ S 3DD7:0640:013E type=1 ca=1 "TTV HD" "CANAL+"
 S 3DD8:0640:013E type=1 ca=1 "Travel Channel HD" "CANAL+"
 S 3DD9:0640:013E type=1 ca=1 "Food Network" "CANAL+"
 S 3DED:0640:013E type=1 ca=1 "TVN 24 HD" "CANAL+"
-S 3E1D:2EE0:013E type=1 ca=1 "Sundance TV HD" "CANAL+"
+S 3E1D:2EE0:013E type=1 ca=1 "FilmMania" "CANAL+"
 S 3E1E:2EE0:013E type=1 ca=1 "E! Entertainment HD" "CANAL+"
 S 3E20:2EE0:013E type=1 ca=1 "Sci fi HD" "CANAL+"
 S 3E22:2EE0:013E type=1 ca=1 "HISTORY 2 HD" "CANAL+"
@@ -1145,7 +1147,7 @@ S 3E26:2EE0:013E type=1 ca=1 "13 Ulica HD" "CANAL+"
 S 4206:2F44:013E type=1 ca=1 "Dorcel TV" "CANAL+"
 S 421C:2F44:013E type=1 ca=1 "FREEDOM" "CANAL+"
 S 4224:3DB8:013E type=1 ca=1 "Redlight HD" "CANAL+"
-S 422B:2F44:013E type=1 ca=1 "Mezzo" "CANAL+"
+S 422B:2F44:013E type=1 ca=1 "Mezzo." "CANAL+"
 S 422D:2F44:013E type=1 ca=1 "Class TV Moda" "CANAL+"
 S 4232:2F44:013E type=1 ca=1 "CTV - DLA CIEBIE" "CANAL+"
 S 4238:3DB8:013E type=1 ca=1 "Padre Pio TV" "CANAL+"
