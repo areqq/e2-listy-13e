@@ -1,0 +1,21 @@
+{
+  "_opis": "Fala 06.12 na decyzje usera. (1) Usuniecie kanalu 3D55:2C88 (10796 V) z bukietow - operator rozpoczal 03.12 emisje rownolegla na 10719 V (1132:2AF8), stara spadla z LCN 32 na 355; usluga zostaje w lamedb. (2) Mezzo w miejscu 422B:2F44 (10930 H) -> 37A0:044C (11411 H): operator przestawil LCN 260, nowa emisja w pelnym skanie 06.12. (3) Rebranding na tych samych SID wg SDT 06.12: Sundance HD -> FilmMania, Nuta Gold -> Music Gold, Nuta TV -> Music TV.",
+  "rename_services": [
+    {"sid": "3E1D", "tsid": "2EE0", "new_name": "FilmMania"},
+    {"sid": "3D76", "tsid": "2C88", "new_name": "Music Gold"},
+    {"sid": "3D77", "tsid": "2C88", "new_name": "Music TV"}
+  ],
+  "targets": [
+    {"bouquet": "userbouquet.PolskaFull.tv",
+     "moves": [ {"name": "Mezzo", "old_sid": "422B", "old_tsid": "2F44", "new_sid": "37A0", "new_tsid": "044C"} ],
+     "remove": [ {"name": "Canal+ 1 Premium HD", "sid": "3D55", "tsid": "2C88"} ]},
+    {"bouquet": "userbouquet.Muzyka.tv",
+     "moves": [ {"name": "Mezzo", "old_sid": "422B", "old_tsid": "2F44", "new_sid": "37A0", "new_tsid": "044C"} ]},
+    {"bouquet": "userbouquet.RAI&TivuSat.tv",
+     "moves": [ {"name": "Mezzo", "old_sid": "422B", "old_tsid": "2F44", "new_sid": "37A0", "new_tsid": "044C"} ]},
+    {"bouquet": "userbouquet.Film.tv",
+     "remove": [ {"name": "Canal+ 1 Premium HD", "sid": "3D55", "tsid": "2C88"} ]},
+    {"bouquet": "userbouquet.Sport.tv",
+     "remove": [ {"name": "Canal+ 1 Premium HD", "sid": "3D55", "tsid": "2C88"} ]}
+  ]
+}
