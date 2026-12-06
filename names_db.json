@@ -25,9 +25,11 @@
  },
  "0001:0bb8:0001": {
   "names": [
-   "BasicDR-bck"
+   "BasicDR-bck",
+   "BasicDR"
   ],
   "sources": {
+   "BasicDR": "vhannibal",
    "BasicDR-bck": "vhannibal"
   }
  },
@@ -3547,10 +3549,12 @@
  },
  "00d2:25e4:00d5": {
   "names": [
-   "7/8 TV"
+   "7/8 TV",
+   "No Name"
   ],
   "sources": {
-   "7/8 TV": "robocza"
+   "7/8 TV": "robocza",
+   "No Name": "vhannibal"
   }
  },
  "00d2:25e4:013e": {
@@ -9462,7 +9466,8 @@
    "Risate all'italiana",
    "Halloween Collection",
    "Twilight Collection",
-   "Guardie & Ladri Collection"
+   "Guardie & Ladri Collection",
+   "Cinema Christmas"
   ],
   "sources": {
    "Adventure Collection": "kingofsat",
@@ -9470,6 +9475,7 @@
    "BarLume Collection": "vhannibal",
    "BarLume Collection HD": "robocza",
    "Batman Collection": "kingofsat",
+   "Cinema Christmas": "vhannibal",
    "Fast & Furious Collection": "vhannibal",
    "Guardie & Ladri Collection": "vhannibal",
    "Halloween Collection": "robocza",
@@ -9719,6 +9725,14 @@
   "sources": {
    "CANAL+ 360": "vhannibal",
    "Canal+ 360": "robocza"
+  }
+ },
+ "1132:2af8:013e": {
+  "names": [
+   "CANAL+ 1 HD"
+  ],
+  "sources": {
+   "CANAL+ 1 HD": "vhannibal"
   }
  },
  "1133:2af8:013e": {
@@ -10033,6 +10047,14 @@
   "sources": {
    "NETFLIX": "bzyk83",
    "Netflix": "robocza"
+  }
+ },
+ "1193:2af8:013e": {
+  "names": [
+   "TV RACHUNEK"
+  ],
+  "sources": {
+   "TV RACHUNEK": "vhannibal"
   }
  },
  "11fb:2b5c:013e": {
@@ -13125,6 +13147,14 @@
   ],
   "sources": {
    "redpath": "vhannibal"
+  }
+ },
+ "2345:2328:013e": {
+  "names": [
+   "Rudaw HD"
+  ],
+  "sources": {
+   "Rudaw HD": "vhannibal"
   }
  },
  "23b4:0446:0001": {
@@ -17108,9 +17138,11 @@
  "3d76:2c88:013e": {
   "names": [
    "Nuta Gold",
-   "NUTA GOLD"
+   "NUTA GOLD",
+   "Music Gold"
   ],
   "sources": {
+   "Music Gold": "robocza",
    "NUTA GOLD": "vhannibal",
    "Nuta Gold": "robocza"
   }
@@ -17118,9 +17150,11 @@
  "3d77:2c88:013e": {
   "names": [
    "Nuta TV",
-   "NUTA TV"
+   "NUTA TV",
+   "Music TV"
   ],
   "sources": {
+   "Music TV": "robocza",
    "NUTA TV": "vhannibal",
    "Nuta TV": "robocza"
   }
@@ -17438,9 +17472,11 @@
  "3e1d:2ee0:013e": {
   "names": [
    "Sundance HD",
-   "Sundance TV HD"
+   "Sundance TV HD",
+   "FilmMania"
   ],
   "sources": {
+   "FilmMania": "robocza",
    "Sundance HD": "robocza",
    "Sundance TV HD": "antena-canalplus"
   }
